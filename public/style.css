@@ -1,0 +1,130 @@
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-bottom: 1px solid black;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0 0 4px;
+}
+
+header p {
+  margin: 0;
+}
+
+/* --- Авторизация --- */
+
+.auth input {
+  padding: 4px 6px;
+  border: 1px solid black;
+}
+
+.auth button {
+  padding: 4px 10px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+}
+
+#auth-logged {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.error {
+  color: black;
+  font-style: italic;
+  margin: 6px 0 0;
+  min-height: 1em;
+}
+
+/* --- Таблица --- */
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 6px;
+  text-align: left;
+}
+
+.fav-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+}
+
+.fav-btn.active {
+  color: black;
+}
+
+tr.favorite td {
+  font-weight: bold;
+}
+
+/* --- Матчи --- */
+
+.filters {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.filters select {
+  padding: 4px 6px;
+  border: 1px solid black;
+  background: white;
+}
+
+ul.matches {
+  list-style: none;
+  padding: 0;
+}
+
+ul.matches li {
+  border: 1px solid black;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.tour-badge {
+  border: 1px solid black;
+  padding: 2px 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.score {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.hint {
+  color: #444;
+  font-size: 14px;
+}

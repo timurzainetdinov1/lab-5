@@ -1,0 +1,15 @@
+{
+  "name": "kazan-league-lab5",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №5 - база данных в Docker (volume + network)",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

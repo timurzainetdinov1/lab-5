@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Казанская лига</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-text">
+      <h1>Казанская лига</h1>
+      <p>Результаты матчей и турнирная таблица футбольной лиги.</p>
+    </div>
+
+    <!-- Блок авторизации -->
+    <div class="auth" id="auth-block">
+      <div id="auth-forms">
+        <input type="text" id="login-input" placeholder="Логин" autocomplete="username">
+        <input type="password" id="password-input" placeholder="Пароль" autocomplete="current-password">
+        <button id="login-btn">Войти</button>
+        <button id="register-btn">Регистрация</button>
+      </div>
+      <div id="auth-logged" class="hidden">
+        <span>Вы вошли как <strong id="user-login"></strong></span>
+        <button id="logout-btn">Выйти</button>
+      </div>
+      <p id="auth-error" class="error"></p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Турнирная таблица</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Место</th>
+            <th scope="col">Команда</th>
+            <th scope="col">И</th>
+            <th scope="col">В</th>
+            <th scope="col">Н</th>
+            <th scope="col">П</th>
+            <th scope="col">Забито</th>
+            <th scope="col">Пропущено</th>
+            <th scope="col">Очки</th>
+            <th scope="col"></th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+      <p class="hint" id="fav-hint">Войдите, чтобы добавлять команды в избранное.</p>
+    </section>
+
+    <section>
+      <h2>Результаты матчей</h2>
+      <div class="filters">
+        <label>
+          Команда:
+          <select id="team-filter">
+            <option value="">Все команды</option>
+          </select>
+        </label>
+        <label id="fav-filter-label" class="hidden">
+          <input type="checkbox" id="fav-filter">
+          Только избранные команды
+        </label>
+      </div>
+      <ul id="matches-list" class="matches"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
